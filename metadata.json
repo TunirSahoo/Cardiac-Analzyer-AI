@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Cardio-Sound AI Analyzer",
+  "description": "An AI-powered application that analyzes uploaded heartbeat audio files to provide a detailed potential diagnosis and flag possible cardiac conditions. This tool is for informational purposes only and is not a substitute for professional medical advice.",
+  "requestFramePermissions": []
+}
